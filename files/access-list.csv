@@ -1,0 +1,6 @@
+person,where,role now,role needed,action,2-step login
+Dara (artist),Drive,Editor,Editor,Keep,On
+Former artist,Drive,Editor,None,Remove access,On
+Freelancer,Drive,Editor,Editor on sounds folder only,Remove wider access and share only the sounds folder,On
+Client,Drive,Editor,Viewer,Turn off anyone-with-link editing and invite as Viewer,Unknown - to confirm
+Producer,GitHub,Owner,Owner,Keep and turn on 2-step login,Off - must turn on
