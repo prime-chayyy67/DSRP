@@ -1,0 +1,8 @@
+file,type,where it came from
+exports/sprites/submarine_v02.png,sprite,Drawn by our teammate Dara
+exports/sprites/jellyfish_v03.png,sprite,Downloaded: see source-pages/jellyfish.html
+exports/sprites/coral-texture_v01.png,texture,Downloaded: see source-pages/coral-texture.html
+exports/sprites/whale_v01.png,sprite,Downloaded: see source-pages/whale.html
+exports/audio/sonar-ping_v01.ogg,sound,Downloaded: see source-pages/sonar-ping.html
+exports/audio/bubbles_v01.ogg,sound,Downloaded: see source-pages/bubbles.html
+exports/audio/rescue-alert_v01.ogg,sound,Cut from a video: see source-pages/rescue-alert.html
