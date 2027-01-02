@@ -1,4 +1,4 @@
 build_name = deep-sea-rescue
 sprite_size = 512
 audio_format = ogg
-upload_api_key = FAKE-KEY-FOR-CLASS-ONLY-1234
+upload_api_key = REMOVED - keep the key outside the repo
